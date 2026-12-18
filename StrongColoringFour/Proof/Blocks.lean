@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Transport
+module
+
+public import StrongColoringFour.Proof.Transport
 
 /-!
 # Weights on a complete-graph factor
@@ -8,6 +10,8 @@ in its support must therefore have distinct exponents, hence uses all
 four exponents. The four weights on the complementary exponents have
 product `-1`, independently of their order.
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 

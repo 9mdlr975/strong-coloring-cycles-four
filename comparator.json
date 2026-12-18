@@ -1,0 +1,12 @@
+{
+  "challenge_module": "StrongColoringFour.Challenge",
+  "solution_module": "StrongColoringFour.Solution",
+  "theorem_names": [
+    "StrongColoringFour.Palomar.strong_colouring_cycles_four",
+    "StrongColoringFour.Palomar.strong_colouring_max_degree_le_two",
+    "StrongColoringFour.Palomar.strong_four_choosable_max_degree_le_two"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

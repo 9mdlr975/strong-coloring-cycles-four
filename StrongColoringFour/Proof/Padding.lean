@@ -1,5 +1,7 @@
-import StrongColoringFour.Proof.Packing
-import StrongColoringFour.Proof.Polynomial
+module
+
+public import StrongColoringFour.Proof.Packing
+public import StrongColoringFour.Proof.Polynomial
 
 /-!
 # Matching the block partition
@@ -9,6 +11,8 @@ of each fibre. The resulting order identifies that partition with the
 standard complete-graph factor. Composing the two labellings gives the
 permutation in the polynomial certificate.
 -/
+
+@[expose] public section
 
 namespace Proof
 namespace Padding

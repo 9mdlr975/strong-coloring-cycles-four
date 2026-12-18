@@ -1,5 +1,7 @@
-import StrongColoringFour.Spec.Defs
-import StrongColoringFour.Spec.Headlines
-import StrongColoringFour.Spec.Obligations
-import StrongColoringFour.Spec.Conditional
-import StrongColoringFour.Spec.Witnesses
+module
+
+public import StrongColoringFour.Spec.Defs
+public import StrongColoringFour.Spec.Headlines
+public import StrongColoringFour.Spec.Obligations
+public import StrongColoringFour.Spec.Conditional
+public import StrongColoringFour.Spec.Witnesses

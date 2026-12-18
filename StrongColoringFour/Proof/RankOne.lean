@@ -1,5 +1,7 @@
-import StrongColoringFour.Proof.Frame
-import StrongColoringFour.Proof.Products
+module
+
+public import StrongColoringFour.Proof.Frame
+public import StrongColoringFour.Proof.Products
 
 /-!
 # A rank-one pairing in every even arity
@@ -11,6 +13,8 @@ each five-term orbit, leaving just the distinguished line. Induction
 reduces the value of every such functional to its value on the pure
 power of the bracket cube.
 -/
+
+@[expose] public section
 
 namespace Proof
 namespace Tensor

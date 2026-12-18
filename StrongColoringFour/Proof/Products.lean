@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Orbits
+module
+
+public import StrongColoringFour.Proof.Orbits
 
 /-!
 # Products of even tensors
@@ -7,6 +9,8 @@ The two injections below follow exactly the vertex order used in
 `disjointUnionEven`. All three operations (translation, pairing and
 projection) respect this product.
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 

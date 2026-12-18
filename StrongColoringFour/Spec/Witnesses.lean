@@ -1,5 +1,7 @@
-import Mathlib.Combinatorics.SimpleGraph.CycleGraph
-import StrongColoringFour.Spec.Conditional
+module
+
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+public import StrongColoringFour.Spec.Conditional
 
 /-!
 # Non-Vacuity Witnesses and Sanity Checks
@@ -14,6 +16,8 @@ intended:
 4. `choosable_four_implies_colorable_four`: explicit check that `Choosable G 4 → G.Colorable 4`.
 5. Non-vacuity obligations `O1`, `O2` for all four frozen headlines.
 -/
+
+@[expose] public section
 
 namespace Spec.Witnesses
 

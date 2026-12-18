@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Tensor
+module
+
+public import StrongColoringFour.Proof.Tensor
 
 /-!
 # Three free orbits on a pair of vertices
@@ -9,6 +11,8 @@ difference is zero, so a nontrivial relation would yield a nontrivial
 constant-on-orbits relation. Three coefficients of the orbit sums
 rule this out.
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 
@@ -22,7 +26,7 @@ lemma fixed_e : c5Step eVec = eVec := by
 abbrev Orbit := Fin 3 × Fin 5
 
 /-- Coefficient of degree `j` in the translate of a monomial of degree `d`. -/
-private def translate (d : Fin 4) (s : Fin 5) (j : Fin 4) : K :=
+def translate (d : Fin 4) (s : Fin 5) (j : Fin 4) : K :=
   (Nat.choose d.val j.val : K) * (s.val : K) ^ (d.val - j.val)
 
 def orbit (p : Orbit) : TensorV3 2 :=

@@ -1,8 +1,12 @@
-import StrongColoringFour.Proof.Bases
-import StrongColoringFour.Proof.Swap
-import StrongColoringFour.Spec.Conditional
+module
+
+public import StrongColoringFour.Proof.Bases
+public import StrongColoringFour.Proof.Swap
+public import StrongColoringFour.Spec.Conditional
 
 /-! # Nonvanishing for every canonical union and every block order -/
+
+@[expose] public section
 
 namespace Proof
 

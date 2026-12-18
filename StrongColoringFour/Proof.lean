@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Main
+module
+
+public import StrongColoringFour.Proof.Main
 
 /-!
 # Proof of strong four-colouring

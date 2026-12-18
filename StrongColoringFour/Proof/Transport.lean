@@ -1,5 +1,7 @@
-import StrongColoringFour.Proof.Cubic
-import StrongColoringFour.Proof.Sign
+module
+
+public import StrongColoringFour.Proof.Cubic
+public import StrongColoringFour.Proof.Sign
 
 /-!
 # Relabelling and disjoint union
@@ -8,6 +10,8 @@ Relabelling changes only the variable names. Disjoint union multiplies
 the two polynomials in separate sets of variables, so the coefficient
 tensor is the product tensor in the corresponding order.
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 

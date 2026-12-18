@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Orbits
+module
+
+public import StrongColoringFour.Proof.Orbits
 
 /-!
 # A basis adapted to translation
@@ -7,6 +9,8 @@ The invariant line and the three free orbits give sixteen independent
 vectors. The coefficient map is bijective by counting dimensions (here,
 equivalently, counting the elements of the two finite vector spaces).
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 

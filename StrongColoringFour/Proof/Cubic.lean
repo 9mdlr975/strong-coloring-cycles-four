@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Products
+module
+
+public import StrongColoringFour.Proof.Products
 
 /-!
 # Cubic graph polynomials as tensors
@@ -8,6 +10,8 @@ most three, and the coefficient tensor determines the entire graph
 polynomial. Under this correspondence the Pascal matrix on each slot
 is exactly the substitution `X ↦ X + 1`.
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 

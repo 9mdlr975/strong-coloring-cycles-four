@@ -1,11 +1,13 @@
-import Mathlib.Algebra.MvPolynomial.CommRing
-import Mathlib.Algebra.MvPolynomial.Degrees
-import Mathlib.Algebra.MvPolynomial.Eval
-import Mathlib.Combinatorics.SimpleGraph.Basic
-import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
-import Mathlib.Combinatorics.SimpleGraph.Finite
-import Mathlib.Data.Set.Card
-import Mathlib.RingTheory.MvPolynomial.Homogeneous
+module
+
+public import Mathlib.Algebra.MvPolynomial.CommRing
+public import Mathlib.Algebra.MvPolynomial.Degrees
+public import Mathlib.Algebra.MvPolynomial.Eval
+public import Mathlib.Combinatorics.SimpleGraph.Basic
+public import Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex
+public import Mathlib.Combinatorics.SimpleGraph.Finite
+public import Mathlib.Data.Set.Card
+public import Mathlib.RingTheory.MvPolynomial.Homogeneous
 
 /-!
 # Strong Four-Colouring and List-Colouring Definitions
@@ -18,6 +20,8 @@ The definitions `cliquesOf`, `IsCycleUnion`, and `IsFourBlockPartition` match
 the canonical `SimpleGraph` formulation of Haxell's Problem 3.1
 (`arXiv:2511.02892`, `FormalConjectures/Arxiv/2511.02892/StrongColouring.lean`).
 -/
+
+@[expose] public section
 
 namespace Spec
 

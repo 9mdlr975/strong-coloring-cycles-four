@@ -1,5 +1,7 @@
-import Mathlib.Data.ZMod.Basic
-import StrongColoringFour.Spec.Defs
+module
+
+public import Mathlib.Data.ZMod.Basic
+public import StrongColoringFour.Spec.Defs
 
 /-!
 # Frozen Headline Propositions
@@ -17,6 +19,8 @@ colouring and strong list-colouring:
 4. `Spec.ModFiveGraphPolyCertificate` — the algebraic mod-`5` Combinatorial
    Nullstellensatz / Alon–Tarsi certificate for `G ⊔ cliquesOf p`.
 -/
+
+@[expose] public section
 
 namespace Spec
 

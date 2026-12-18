@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Average
+module
+
+public import StrongColoringFour.Proof.Average
 
 /-!
 # The three families with their chains contracted
@@ -7,6 +9,8 @@ Use the given order of every edge. In particular the two closing
 edges of the prism run back to the first pair, whereas the closing
 edge of the corner runs from vertex one to vertex three.
 -/
+
+@[expose] public section
 
 namespace Proof.Contraction
 

@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.RankOne
+module
+
+public import StrongColoringFour.Proof.RankOne
 
 /-!
 # The sign character
@@ -8,6 +10,8 @@ acts by a character. The first transposition negates the first bracket
 cube. Since all transpositions are conjugate, this determines the
 character on the whole symmetric group.
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 

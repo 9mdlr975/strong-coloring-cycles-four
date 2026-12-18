@@ -1,5 +1,7 @@
-import Mathlib.Combinatorics.Nullstellensatz
-import StrongColoringFour.Spec.Obligations
+module
+
+public import Mathlib.Combinatorics.Nullstellensatz
+public import StrongColoringFour.Spec.Obligations
 
 /-!
 # Passing to subgraphs
@@ -9,6 +11,8 @@ only once, even when the covering product has several copies in both directions.
 A nonzero coefficient of the product then has a summand whose first exponent
 is bounded by that of the product.
 -/
+
+@[expose] public section
 
 namespace Proof
 

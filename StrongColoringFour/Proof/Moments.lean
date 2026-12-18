@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Tensor
+module
+
+public import StrongColoringFour.Proof.Tensor
 
 /-!
 # The two-variable contraction as a weighted sum
@@ -8,6 +10,8 @@ the coefficient of `x^i` by summation over the field. Use their products
 with the four skew weights to write the contraction as a sum of ordinary
 evaluations. This lets us eliminate pairs of variables in any order.
 -/
+
+@[expose] public section
 
 namespace Proof.Contraction
 

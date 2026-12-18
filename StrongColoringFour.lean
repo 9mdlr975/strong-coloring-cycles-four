@@ -1,2 +1,4 @@
-import StrongColoringFour.Spec
-import StrongColoringFour.Proof
+module
+
+public import StrongColoringFour.Spec
+public import StrongColoringFour.Proof

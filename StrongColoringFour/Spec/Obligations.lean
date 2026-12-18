@@ -1,6 +1,8 @@
-import Mathlib.GroupTheory.Perm.Sign
-import Mathlib.LinearAlgebra.LinearIndependent.Defs
-import StrongColoringFour.Spec.Headlines
+module
+
+public import Mathlib.GroupTheory.Perm.Sign
+public import Mathlib.LinearAlgebra.LinearIndependent.Defs
+public import StrongColoringFour.Spec.Headlines
 
 /-!
 # Modular Computer-Free Proof Obligations
@@ -11,6 +13,8 @@ the `SL_2(F_5)` / `C_5` tensor formalism on `Sym^3(F_5^2)`, and the eight modula
 proof obligations forming the computer-free proof DAG for unrestricted `d = 2`
 strong `4`-colourability and strong `4`-choosability.
 -/
+
+@[expose] public section
 
 namespace Spec
 

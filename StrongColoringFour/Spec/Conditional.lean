@@ -1,5 +1,7 @@
-import Mathlib.Data.Rat.Cast.CharZero
-import StrongColoringFour.Spec.Obligations
+module
+
+public import Mathlib.Data.Rat.Cast.CharZero
+public import StrongColoringFour.Spec.Obligations
 
 /-!
 # Conditional Equivalences and Proof-DAG Assembly
@@ -15,6 +17,8 @@ Establishes:
 3. Explicit-argument conditional assembly theorems linking Slots 1–8 of the
    computer-free proof DAG to all four frozen headlines.
 -/
+
+@[expose] public section
 
 namespace Conditional
 

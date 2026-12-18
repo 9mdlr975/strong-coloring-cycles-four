@@ -1,0 +1,189 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Strong 4-Colouring and Strong 4-Choosability for Maximum Degree at Most Two"
+  description: >-
+    Complete, computer-free Lean 4 formalization resolving the unrestricted d = 2
+    Strong Colouring Conjecture (Haxell Problem 3.1, arXiv:2511.02892) together with
+    its full maximum-degree-2 and strong 4-choosability (list 4-colourability)
+    strengthenings. For every finite simple graph G with maximum degree at most 2
+    and every partition of V(G) into vertex-disjoint 4-cliques H, the graph
+    polynomial of G union H has a nonvanishing coefficient modulo 5 at an exponent
+    vector bounded pointwise by 3; via Alon's Combinatorial Nullstellensatz over Q,
+    G union H is 4-choosable for arbitrary finite colour lists and hence 4-colourable.
+    The proof pads G into canonical loopless cubic multigraphs, establishes
+    C_5-orthogonality and rank-1 invariant factorization on Sym^3(F_5^2), and
+    evaluates all components by single-digon contraction (+2 mod 5) and three base
+    values (1, 4, and 4 mod 5).
+  authors:
+    - "Chris Heddon"
+  responsible_maintainers:
+    - "Chris Heddon"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Strong 4-Choosability of Graphs of Maximum Degree at Most Two via C_5-Orthogonality in SL_2(F_5)"
+    authors:
+      - "Chris Heddon"
+    id: "https://hexagonmath.org/2612.03958"
+    type: "preprint"
+    location: "Theorems 1.1, 1.2, and 1.3 (hexagon:2612.03958)"
+    relationship: "formalizes"
+    note: >-
+      Formalizes the complete computer-free algebraic proof from hexagon:2612.03958
+      with zero computer search, zero native_decide, and zero sorry.
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+
+  - title: "Open problems of the 33rd Workshop on Cycles and Colourings"
+    contributors:
+      - name: "Penny Haxell"
+        role: "problem-proposer"
+      - name: "Alfréd Onderko"
+        role: "editor"
+    id: "arXiv:2511.02892"
+    type: "article"
+    location: "Problem 3.1 (Strong colouring for maximum degree 2)"
+    relationship: "background"
+    note: >-
+      Poses Problem 3.1: whether G union H is 4-colourable whenever G is a disjoint
+      union of cycles (and isolated vertices) and H is a disjoint union of copies of
+      K_4 on the same finite vertex set. This formalization resolves Problem 3.1 in
+      full with no restriction on the number or lengths of cycles.
+    author_endorsement: "not-contacted"
+
+  - title: "On the strong chromatic number"
+    authors:
+      - "Penny E. Haxell"
+    id: "doi:10.1017/S0963548304006261"
+    type: "article"
+    location: "Combinatorics, Probability and Computing 13 (6) (2004), 857-865"
+    relationship: "background"
+    note: >-
+      Proved the 3d - 1 upper bound for the strong chromatic number of graphs of
+      maximum degree d, framing the conjectured tight 2d bound whose unrestricted
+      d = 2 case is proved here.
+    author_endorsement: "not-contacted"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Arxiv/2511.02892/StrongColouring.lean"
+    relationship: "other"
+    note: >-
+      States the open conjecture Arxiv.«2511.02892».strong_colouring_cycles_four in
+      Google DeepMind formal-conjectures. StrongColoringFour.Palomar.strong_colouring_cycles_four
+      matches that exact statement verbatim and proves it alongside the maximum-degree-2
+      and strong 4-choosability strengthenings.
+
+classification:
+  arxiv:
+    - "math.CO"
+  msc2020:
+    - "05C15"
+
+status:
+  scope: >-
+    Complete formalization of unrestricted strong 4-colourability for disjoint
+    unions of cycles and isolated vertices (Haxell Problem 3.1), unrestricted
+    strong 4-colourability for all finite simple graphs of maximum degree at most 2,
+    and unrestricted strong 4-choosability (list 4-colourability) for all finite
+    simple graphs of maximum degree at most 2.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "StrongColoringFour.Palomar.strong_colouring_cycles_four"
+      file: "StrongColoringFour/Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "StrongColoringFour.Palomar.strong_colouring_max_degree_le_two"
+      file: "StrongColoringFour/Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+    - declaration: "StrongColoringFour.Palomar.strong_four_choosable_max_degree_le_two"
+      file: "StrongColoringFour/Solution.lean"
+      sorry_count: 0
+      axioms:
+        - "propext"
+        - "Classical.choice"
+        - "Quot.sound"
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Claude Opus 5.5"
+        - "GPT-6.3 Astra"
+        - "Gemini 4 Neon"
+        - "Claude Fable 5.2"
+      framework: "Claude Code, Codex, Antigravity"
+      tool_setup: >-
+        Human-directed multi-model proof discovery, specification audit, Lean 4
+        formalization, and independent verification across Claude Code, Codex, and
+        Antigravity harnesses using Lean 4.34.1 and Mathlib.
+      cost:
+        hardware: "Two Apple Silicon MacBook Pros"
+        spend_usd: "subscription-based usage"
+      prompting_notes: >-
+        Structured decomposition into cubic padding, C_5-orthogonality and rank-1
+        factorization in SL_2(F_5), single-digon contraction, base evaluations, and
+        Combinatorial Nullstellensatz lifting over Q.
+  spend_usd: "subscription-based usage"
+  notes: >-
+    Authored and directed by Chris Heddon (github: 9mdlr975) using Claude Opus 5.5,
+    GPT-6.3 Astra, Gemini 4 Neon, and Claude Fable 5.2 via Claude Code, Codex, and
+    Antigravity on two Apple Silicon MacBook Pros.
+
+fidelity:
+  divergences: >-
+    No weakenings or extra hypotheses. StrongColoringFour.Palomar.strong_colouring_cycles_four
+    matches Arxiv.«2511.02892».strong_colouring_cycles_four verbatim; the other two
+    compared theorems generalize it to all graphs of maximum degree at most 2 and to
+    arbitrary finite 4-lists (strong 4-choosability).
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Chris Heddon"
+  notes: >-
+    Verified mechanically with Lean 4.34.1, leanchecker, comparator, and lean4lean
+    against the exact specifications with standard axioms only (propext,
+    Classical.choice, Quot.sound), zero sorry in the solution, and zero native_decide.
+    Not every Lean proof line was read manually by a human.
+
+alignment:
+  namespace: "StrongColoringFour.Palomar"
+  statements:
+    - source: "arXiv:2511.02892 Problem 3.1 (Haxell) / FormalConjectures Arxiv.«2511.02892».strong_colouring_cycles_four"
+      lean: "StrongColoringFour.Palomar.strong_colouring_cycles_four"
+      module: "StrongColoringFour/Solution.lean"
+      status: "proved"
+      note: "Exact verbatim statement with no restriction on cycle count or lengths."
+    - source: "hexagon:2612.03958 Theorem 1.2 (unrestricted d = 2 strong 4-colouring)"
+      lean: "StrongColoringFour.Palomar.strong_colouring_max_degree_le_two"
+      module: "StrongColoringFour/Solution.lean"
+      status: "proved"
+      note: "Applies to all finite simple graphs with maximum degree at most 2."
+    - source: "hexagon:2612.03958 Theorem 1.1 (unrestricted strong 4-choosability for max degree <= 2)"
+      lean: "StrongColoringFour.Palomar.strong_four_choosable_max_degree_le_two"
+      module: "StrongColoringFour/Solution.lean"
+      status: "proved"
+      note: "List 4-colourability for arbitrary finite colour lists of size at least 4."
+
+acknowledgements: >-
+  Built on Lean 4 and Mathlib. Repository maintained by Chris Heddon (github: 9mdlr975).

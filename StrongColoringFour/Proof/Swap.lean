@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Blocks
+module
+
+public import StrongColoringFour.Proof.Blocks
 
 /-!
 # The central coefficient and the swap lemma
@@ -7,6 +9,8 @@ In the central coefficient the exponents are complementary. Inserting
 the invariant pairing weights costs exactly one minus sign per block.
 The rank-one formula and the sign character now apply directly.
 -/
+
+@[expose] public section
 
 namespace Proof
 namespace Tensor

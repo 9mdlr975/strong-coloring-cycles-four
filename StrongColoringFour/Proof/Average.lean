@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Evaluation
+module
+
+public import StrongColoringFour.Proof.Evaluation
 
 /-!
 # Eliminating a chain of digons
@@ -8,6 +10,8 @@ An open chain with fixed terminal values contributes a power of two
 times the original edge difference. This calculation keeps the
 orientations of the entry and exit edges.
 -/
+
+@[expose] public section
 
 namespace Proof.Contraction
 

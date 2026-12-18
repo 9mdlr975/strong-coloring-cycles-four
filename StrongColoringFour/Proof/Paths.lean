@@ -1,4 +1,6 @@
-import StrongColoringFour.Spec.Obligations
+module
+
+public import StrongColoringFour.Spec.Obligations
 
 /-!
 # Circular orders for graphs of maximum degree two
@@ -8,6 +10,8 @@ either end. Each interior vertex already has two neighbours, so the
 only possible additional edge joins the ends. Thus the path gives a
 closed piece with a circular ordering. We take isolated vertices first.
 -/
+
+@[expose] public section
 
 namespace Proof.Padding
 

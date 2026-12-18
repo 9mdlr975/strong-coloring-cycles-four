@@ -1,5 +1,7 @@
-import StrongColoringFour.Proof.Canonical
-import StrongColoringFour.Proof.Padding
+module
+
+public import StrongColoringFour.Proof.Canonical
+public import StrongColoringFour.Proof.Padding
 
 /-!
 # Strong four-colouring and list-colouring
@@ -9,6 +11,8 @@ a nonzero bounded coefficient for the simple union. Lifting to the
 rationals permits arbitrary finite palettes, even ones much larger
 than the field used in the coefficient calculation.
 -/
+
+@[expose] public section
 
 namespace Proof
 

@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Circuits
+module
+
+public import StrongColoringFour.Proof.Circuits
 
 /-!
 # Cubic padding on an even set
@@ -7,6 +9,8 @@ Remove an even piece or a pair of odd pieces. When both odd pieces are
 singletons we simply use a triple edge. Only a singleton paired with a
 larger piece requires a corner. At that point there are no isolates left.
 -/
+
+@[expose] public section
 
 namespace Proof.Padding
 

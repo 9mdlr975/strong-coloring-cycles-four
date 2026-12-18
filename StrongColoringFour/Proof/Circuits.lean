@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Paths
+module
+
+public import StrongColoringFour.Proof.Paths
 
 /-!
 # Placing circular orders into the cubic components
@@ -8,6 +10,8 @@ two sides of a prism, with the first three vertices on each side joined
 across the prism. A singleton paired with an odd order replaces one side
 by the apex of a decorated complete graph.
 -/
+
+@[expose] public section
 
 namespace Proof.Padding
 

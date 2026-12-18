@@ -1,6 +1,8 @@
-import Mathlib.Algebra.BigOperators.Fin
-import Mathlib.Algebra.Field.ZMod
-import StrongColoringFour.Spec.Obligations
+module
+
+public import Mathlib.Algebra.BigOperators.Fin
+public import Mathlib.Algebra.Field.ZMod
+public import StrongColoringFour.Spec.Obligations
 
 /-!
 # Translation and the invariant pairing
@@ -10,6 +12,8 @@ The isometry follows from the single binary cubic calculation by taking
 products, including the empty product. No averaging by the group order
 is available in characteristic five.
 -/
+
+@[expose] public section
 
 namespace Proof.Tensor
 

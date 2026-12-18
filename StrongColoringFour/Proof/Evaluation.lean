@@ -1,6 +1,8 @@
-import StrongColoringFour.Proof.Cubic
-import StrongColoringFour.Proof.Moments
-import StrongColoringFour.Proof.RankOne
+module
+
+public import StrongColoringFour.Proof.Cubic
+public import StrongColoringFour.Proof.Moments
+public import StrongColoringFour.Proof.RankOne
 
 /-!
 # Evaluating the projection pair by pair
@@ -9,6 +11,8 @@ A configuration assigns a pair of field elements to each consecutive
 pair of vertices. Summing evaluations against the product of the pair
 weights gives exactly the projection of the coefficient tensor.
 -/
+
+@[expose] public section
 
 namespace Proof.Contraction
 

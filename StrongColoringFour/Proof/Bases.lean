@@ -1,4 +1,6 @@
-import StrongColoringFour.Proof.Chains
+module
+
+public import StrongColoringFour.Proof.Chains
 
 /-!
 # Exact component values
@@ -7,6 +9,8 @@ For the prism, contract the last matched edge to a quadratic in the
 four remaining values. Contracting the middle edge then gives four
 times the square of the first edge. Only the bracket cube remains.
 -/
+
+@[expose] public section
 
 namespace Proof
 namespace Contraction
