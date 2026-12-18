@@ -72,7 +72,7 @@ related_formalizations:
     note: >-
       States the open conjecture Arxiv.«2511.02892».strong_colouring_cycles_four in
       Google DeepMind formal-conjectures. StrongColoringFour.Palomar.strong_colouring_cycles_four
-      matches that exact statement verbatim and proves it alongside the maximum-degree-2
+      unfolds cliquesOf and proves the same proposition alongside the maximum-degree-2
       and strong 4-choosability strengthenings.
 
 classification:
@@ -135,7 +135,9 @@ automation:
       tool_setup: >-
         Human-directed multi-model proof discovery, specification audit, Lean 4
         formalization, and independent verification across Claude Code, Codex, and
-        Antigravity harnesses using Lean 4.34.1 and Mathlib.
+        Antigravity harnesses. The original paper used Lean 4.34.1 and Mathlib.
+        This Palomar submission uses Lean 4.37.1 and Mathlib v4.37.1
+        (58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
       cost:
         hardware: "Two Apple Silicon MacBook Pros"
         spend_usd: "subscription-based usage"
@@ -152,18 +154,19 @@ automation:
 fidelity:
   divergences: >-
     No weakenings or extra hypotheses. StrongColoringFour.Palomar.strong_colouring_cycles_four
-    matches Arxiv.«2511.02892».strong_colouring_cycles_four verbatim; the other two
-    compared theorems generalize it to all graphs of maximum degree at most 2 and to
-    arbitrary finite 4-lists (strong 4-choosability).
+    is definitionally equal to Arxiv.«2511.02892».strong_colouring_cycles_four
+    after unfolding cliquesOf. The other two theorems generalize it to all graphs
+    of maximum degree at most 2 and to arbitrary finite lists of size at least 4.
 
 review:
   status: "self-assessed"
   reviewers:
     - "Chris Heddon"
   notes: >-
-    Verified mechanically with Lean 4.34.1, leanchecker, comparator, and lean4lean
-    against the exact specifications with standard axioms only (propext,
-    Classical.choice, Quot.sound), zero sorry in the solution, and zero native_decide.
+    The original Lean 4.34.1 proof was checked with leanchecker, comparator,
+    and lean4lean. The Palomar checks on Lean 4.37.1 use lake comparator and
+    leanchecker for all three solution theorems. Only propext, Classical.choice,
+    and Quot.sound are permitted. The three placeholders are confined to Challenge.
     Not every Lean proof line was read manually by a human.
 
 alignment:
@@ -173,7 +176,7 @@ alignment:
       lean: "StrongColoringFour.Palomar.strong_colouring_cycles_four"
       module: "StrongColoringFour/Solution.lean"
       status: "proved"
-      note: "Exact verbatim statement with no restriction on cycle count or lengths."
+      note: "Definitionally equal after unfolding cliquesOf, with no restriction on cycle count or lengths."
     - source: "hexagon:2612.03958 Theorem 1.2 (unrestricted d = 2 strong 4-colouring)"
       lean: "StrongColoringFour.Palomar.strong_colouring_max_degree_le_two"
       module: "StrongColoringFour/Solution.lean"

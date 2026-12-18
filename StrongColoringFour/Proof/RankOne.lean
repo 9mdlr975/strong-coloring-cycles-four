@@ -28,7 +28,7 @@ private def build (c : Label → TensorV3 (2*m)) : TensorV3 (2*(m+1)) :=
 
 private lemma slice (c : Label → TensorV3 (2*m)) (u : Index (2*m)) (v : Index 2) :
     build c (join m 1 (u,v)) = assemble (fun a => c a u) v := by
-  simp only [build, assemble, sum_apply, box_join, Pi.smul_apply, smul_eq_mul]
+  simp only [build, assemble, Finset.sum_apply, box_join, Pi.smul_apply, smul_eq_mul]
 
 private lemma build_injective : Function.Injective (build (m := m)) := by
   intro c d h

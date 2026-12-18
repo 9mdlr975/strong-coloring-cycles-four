@@ -11,7 +11,7 @@ public import StrongColoringFour.Proof.Main
 
 Proves the three headline theorems stated in `StrongColoringFour.Challenge` with
 identical kernel types, using only the standard axioms `propext`, `Classical.choice`,
-and `Quot.sound` (zero `sorry`, zero `admit`, zero `native_decide`).
+and `Quot.sound`.
 -/
 
 @[expose] public section

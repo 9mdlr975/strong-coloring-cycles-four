@@ -46,7 +46,7 @@ private lemma k4_distinct (a : Index 4) (h : cubicTensor k4Graph a ≠ 0) :
     have neg : cubicTensor k4Graph a = -cubicTensor k4Graph a := by
       calc
         _ = cubicTensor (k4Graph.relabel (swap i j)) a := by rw [cubic_relabel, move, hp]
-        _ = _ := by unfold cubicTensor; rw [swap_k4 _ _ hij, coeff_neg]
+        _ = _ := by simp [cubicTensor, swap_k4 _ _ hij]
     exact h ((show ∀ x : K, x = -x → x = 0 from by decide) _ neg)
   intro i j he
   rcases lt_trichotomy i j with hlt | rfl | hgt

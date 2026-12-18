@@ -11,7 +11,7 @@ public import Mathlib.Data.Set.Card
 This module states the three headline theorems submitted for verification:
 
 1. `StrongColoringFour.Palomar.strong_colouring_cycles_four`: Haxell's Problem 3.1
-   (`arXiv:2511.02892`, verbatim equivalent to
+   (`arXiv:2511.02892`, definitionally equal to
    `Arxiv.«2511.02892».strong_colouring_cycles_four` in Google DeepMind
    `formal-conjectures`). For every finite simple graph `G` whose vertices all have
    degree `0` or `2` (a disjoint union of cycles and isolated vertices) and every
@@ -41,7 +41,8 @@ vertices (Haxell Problem 3.1, `arXiv:2511.02892`).
 Let `G` be a finite simple graph in which every vertex has degree `0` or `2`, and let
 `p : V → V` partition `V` into fibres of cardinality `4`. Then the graph union of `G`
 with the disjoint union of `4`-cliques `SimpleGraph.fromRel fun u v => p u = p v` is
-`4`-colourable. Matches `Arxiv.«2511.02892».strong_colouring_cycles_four` verbatim. -/
+`4`-colourable. This is `Arxiv.«2511.02892».strong_colouring_cycles_four` with
+`cliquesOf` unfolded. -/
 theorem strong_colouring_cycles_four :
     ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] (p : V → V),
       (∀ v, G.degree v = 0 ∨ G.degree v = 2) →

@@ -102,7 +102,7 @@ private lemma descend {c : Orbit → K} (h : ∑ p, c p • orbit p = 0) (hd : d
   funext ⟨j,s⟩
   have he := congrFun h ![j.castSucc, 0]
   rw [Fintype.sum_prod_type] at he
-  simp only [sum_apply, Pi.smul_apply, smul_eq_mul, hc, ← mul_sum, orbit_sums, Pi.zero_apply,
+  simp only [Finset.sum_apply, Pi.smul_apply, smul_eq_mul, hc, ← mul_sum, orbit_sums, Pi.zero_apply,
     mul_ite, mul_zero, sum_ite_eq', mem_univ, ↓reduceIte] at he
   rw [hc]
   exact (show ∀ (a : K) (k : Fin 3), a * (![4,3,2] : Fin 3 → K) k = 0 → a = 0 from

@@ -20,7 +20,7 @@ open Spec MvPolynomial
 
 theorem combinatorialNullstellensatz : Obligations.CombinatorialNullstellensatz := by
   intro K _ V _ P d hd hdeg L hL
-  exact combinatorial_nullstellensatz_exists_eval_nonzero P d hd
+  exact combinatorial_nullstellensatz_exists_eval_ne_zero P d hd
     (le_antisymm hdeg (le_totalDegree (mem_support_iff.mpr hd))) L hL
 
 section Divisibility
@@ -102,7 +102,7 @@ theorem monotonicityFromCentralCoeff : Obligations.MonotonicityFromCentralCoeff 
   obtain ⟨d, rfl, hd⟩ := coeff_rename_ne_zero _ _ _ (left_ne_zero_of_mul hprod)
   refine ⟨d, fun v => ?_, hd⟩
   have hv := DFunLike.congr_fun (Finset.mem_antidiagonal.mp hmn) (e v)
-  simp only [Finsupp.add_apply, Finsupp.mapDomain_apply_of_injective e.injective,
+  simp only [add_apply, Finsupp.mapDomain_apply_of_injective e.injective,
     Finsupp.equivFunOnFinite_symm_apply_apply] at hv
   omega
 

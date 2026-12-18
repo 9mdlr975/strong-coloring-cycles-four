@@ -79,7 +79,7 @@ def unitVector (a : Index n) : TensorV3 n :=
 
 lemma expansion (x : TensorV3 n) : ∑ a, x a • unitVector a = x := by
   funext b
-  simp [sum_apply, unitVector]
+  simp [unitVector]
 
 lemma step_unit (a b : Index n) : c5Step (unitVector a) b = entry b a := by
   simp [step_formula, unitVector]

@@ -22,7 +22,7 @@ variable {n b : ℕ}
 private lemma complement (a : Index n) :
     powers (opposite a) + powers a = Finsupp.equivFunOnFinite.symm (fun _ => 3) := by
   ext i
-  simp only [Finsupp.add_apply, powers_apply, opposite, Fin.val_rev,
+  simp only [add_apply, powers_apply, opposite, Fin.val_rev,
     Finsupp.equivFunOnFinite_symm_apply_apply]
   omega
 
