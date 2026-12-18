@@ -33,7 +33,7 @@ lemma join_split (a : Index (2*(m+n))) :
     join m n (a ∘ left n, a ∘ right m) = a :=
   (join m n).apply_symm_apply a
 
-lemma prod_split (f : Fin (2*(m+n)) → K) :
+lemma prod_split {M : Type} [CommMonoid M] (f : Fin (2*(m+n)) → M) :
     ∏ i, f i = (∏ i, f (left n i)) * ∏ j, f (right m j) := by
   let e : Fin (2*m + 2*n) ≃ Fin (2*(m+n)) := finCongr (by omega)
   rw [← e.prod_comp f, Fin.prod_univ_add]
