@@ -1,1 +1,2 @@
 import StrongColoringFour.Spec
+import StrongColoringFour.Proof
