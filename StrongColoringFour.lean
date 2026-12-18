@@ -1,0 +1,1 @@
+-- Root module placeholder replaced during Gate G2 specification authoring.
